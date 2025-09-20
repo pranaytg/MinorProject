@@ -1,0 +1,43 @@
+# Core FastAPI and AI
+fastapi
+uvicorn[standard]
+langchain
+langchain-openai
+langchain-community
+openai
+python-dotenv
+
+# System Control and Utilities
+psutil
+requests
+keyboard
+pygetwindow
+subprocess
+threading
+
+# Vision System
+opencv-python
+pillow
+numpy
+
+# Voice System
+pyttsx3
+
+# Global Hotkey System
+pystray
+tkinter
+
+# Search and Data
+duckduckgo-search
+yfinance
+wikipedia
+ddgs
+
+# Additional dependencies for enhanced features
+base64
+io
+time
+os
+json
+logging
+typing
